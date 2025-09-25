@@ -1,0 +1,1 @@
+Este repositório apresenta dois exemplos práticos de manipulação de eventos de mouse utilizando a biblioteca Tkinter do Python. Ambos projetos seguem o mesmo esqueleto, definem uma função que vai receber um evento (event), cria uma janela com um rótulo e liga os eventos usando o método "bind()" do Tkinter.
